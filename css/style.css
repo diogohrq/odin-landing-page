@@ -1,0 +1,102 @@
+:root {
+  --font-family: 'Roboto', sans-serif;
+  --clr-bg-dark-01: #1F2937;
+  --clr-bg-cta: #3882F6;
+  --clr-txt-light-01: #F9FAF8;
+  --clr-txt-light-02: #E5E7EB;
+  --clr-txt-dark-01: #1F2937;
+  --clr-txt-dark-02: #1F2937;
+}
+
+*, *::before, *::after {
+  /* 1. Use a more-intuitive box-sizing model */
+  box-sizing: border-box;
+  /* 2. Remove default margin */
+  margin: 0;
+  /* 3. Remove default padding */
+  padding: 0;
+}
+
+/* 4. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 5. Increase line-height */
+  line-height: 1.5;
+  /* 6. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 7. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 8. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 9. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 10. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+/*
+  11. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+
+body {
+  font-family: var(--font-family);
+}
+
+.container {
+  width: calc(100% - 2.5rem);
+  max-width: 62.5rem;
+  margin-inline: auto;
+}
+
+.nav {
+  background-color: var(--clr-bg-dark-01);
+  padding-top: 1.5rem;
+}
+
+.nav ul {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-logo {
+  margin-right: auto;
+}
+
+.nav-links.nav-logo a {
+  color: var(--clr-txt-light-01);
+  font-size: 1.5rem;
+  font-weight: 900;  
+}
+
+.nav-links a {
+  font-size: 1.125rem;
+  color: var(--clr-txt-light-02);
+  text-decoration: none;
+}
+
