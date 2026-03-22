@@ -100,3 +100,40 @@ body {
   text-decoration: none;
 }
 
+.hero {
+  background-color: var(--clr-bg-dark-01);
+  padding-block: 5.8rem;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 1.5rem;
+}
+
+.hero-content > * {
+  flex: 1;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--clr-txt-light-01);
+}
+
+.hero-text {
+  font-size: 1.125rem;
+  color: var(--clr-txt-light-02);
+  padding-bottom: .625rem;
+}
+
+.hero-cta {
+  background-color: var(--clr-bg-cta);
+  color: var(--clr-txt-light-01);
+  font-weight: 700;
+  border: none;
+  padding: .25rem 2rem;
+  border-radius: .375rem;
+  cursor: pointer;
+}
