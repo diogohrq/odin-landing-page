@@ -73,7 +73,7 @@ body {
 }
 
 .container-smaller {
-  max-width: 56.25rem;
+  max-width: 50rem;
 }
 
 .nav {
@@ -178,5 +178,23 @@ body {
 .card-text {
   color: var(--clr-txt-dark-01);
   text-align: center;
+}
+
+.quote {
+  background-color: var(--clr-txt-light-02);
+  padding-block: 7.5rem 5rem;
+}
+
+.quote-text {
+  color: var(--clr-txt-dark-01);
+  font-size: 2.25rem;
+  font-weight: 300;
+}
+
+.quote-author {
+  color: var(--clr-bg-dark-01);
+  font-weight: 900;
+  font-size: 1.2rem;
+  text-align: right;
 }
 
