@@ -228,3 +228,10 @@ body {
   background-color: transparent;
   border-radius: 8px;
 }
+
+.footer {
+  background-color: var(--clr-bg-dark-01);
+  color: var(--clr-txt-light-01);
+  text-align: center;
+  padding-block: 2.5rem;
+}
